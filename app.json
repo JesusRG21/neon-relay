@@ -1,0 +1,17 @@
+{
+  "name": "neon-relay",
+  "options": {
+    "allow-unauthenticated": true,
+    "memory": "512Mi",
+    "cpu": "1",
+    "port": 8080,
+    "http2": false,
+    "concurrency": 80,
+    "max-instances": 1
+  },
+  "hooks": {
+    "postcreate": {
+      "commands": ["bash scripts/configure-cloud-run.sh"]
+    }
+  }
+}

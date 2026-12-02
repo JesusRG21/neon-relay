@@ -1,0 +1,26 @@
+{
+  "name": "neon-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js",
+    "test:load": "node scripts/load-test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
+  }
+}
